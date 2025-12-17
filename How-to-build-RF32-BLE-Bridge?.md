@@ -17,7 +17,7 @@
 If you have trouble with uploading program from computer, try disconnecting GDO0 -> GPIO 2
 With different pins, please update `Models/Constants.h` in library
 
-3. Download Arduino Software: `https://www.arduino.cc/en/software/`
+3. Download [Arduino Software](https://www.arduino.cc/en/software/)
 4. Download this library
 5. Open in Arduino file `rf32-ble-bridge/rf32-ble-bridge.ino`
 6. Download libraries
